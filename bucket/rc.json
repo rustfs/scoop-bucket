@@ -1,12 +1,12 @@
 {
-    "version": "0.1.38",
+    "version": "0.1.40",
     "description": "A Rust S3 CLI client for S3-compatible object storage",
     "homepage": "https://github.com/rustfs/cli",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rustfs/cli/releases/download/v0.1.38/rustfs-cli-windows-amd64-v0.1.38.zip",
-            "hash": "ca0b19bc07fd7940d77189c02f0d0820372036bdb3aa878c2d479bcb63fa81a1"
+            "url": "https://github.com/rustfs/cli/releases/download/v0.1.40/rustfs-cli-windows-amd64-v0.1.40.zip",
+            "hash": "d9026a1ee62bd6721b56fcc94ead99ec6f1d5f3a569f9e21a8977017558c0022"
         }
     },
     "bin": "rc.exe",
